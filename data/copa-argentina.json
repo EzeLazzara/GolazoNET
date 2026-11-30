@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T19:59:25.094586",
+  "actualizado": "2026-11-30T02:25:11.457355",
   "bracket": {
     "32avos": [
       {
@@ -406,6 +406,18 @@
         "local": "Nicolás Laméndola",
         "visitante": "Tomás Fernández",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Estadísticas Copa Argentina",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Fútbol argentino",
+        "visitante": "Copa Argentina noticias",
+        "goles_l": null,
         "goles_v": null
       },
       {
