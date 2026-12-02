@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T10:12:42.667652",
+  "actualizado": "2026-12-02T16:34:40.746499",
   "bracket": {
     "32avos": [
       {
@@ -478,6 +478,18 @@
         "local": "Agustin Lagos",
         "visitante": "Agustín Medina",
         "goles_l": 2,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Entradas partidos",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Noticias fútbol argentino",
+        "visitante": "Estadísticas Copa Argentina",
+        "goles_l": null,
         "goles_v": null
       },
       {
