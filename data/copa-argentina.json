@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T16:34:40.746499",
+  "actualizado": "2026-12-03T14:33:39.721818",
   "bracket": {
     "32avos": [
       {
@@ -387,25 +387,37 @@
       {
         "local": "Boca Juniors",
         "visitante": "Platense",
-        "goles_l": null,
+        "goles_l": 3,
         "goles_v": null
       },
       {
         "local": "Goles",
-        "visitante": "Adrian Martinez",
+        "visitante": "Adam Bareiro",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Enner Valencia",
-        "visitante": "Guido Carrillo",
+        "local": "Adrian Martinez",
+        "visitante": "Enner Valencia",
         "goles_l": 3,
         "goles_v": null
       },
       {
-        "local": "Nicolás Laméndola",
-        "visitante": "Tomás Fernández",
+        "local": "Guido Carrillo",
+        "visitante": "Nicolás Laméndola",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Copa Argentina merchandise",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Fútbol en vivo",
+        "visitante": "Estadísticas de fútbol",
+        "goles_l": null,
         "goles_v": null
       },
       {
@@ -433,14 +445,14 @@
         "goles_v": null
       },
       {
-        "local": "Nicolás Laméndola",
-        "visitante": "Milton Delgado",
+        "local": "Tomás Silva",
+        "visitante": "Nicolás Laméndola",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Lautaro Godoy",
-        "visitante": "Lautaro Blanco",
+        "local": "Milton Delgado",
+        "visitante": "Lautaro Godoy",
         "goles_l": null,
         "goles_v": null
       },
@@ -470,39 +482,27 @@
       },
       {
         "local": "Martín García",
-        "visitante": "Nacho Fernández",
+        "visitante": "Milton Delgado",
         "goles_l": 3,
         "goles_v": null
       },
       {
-        "local": "Agustin Lagos",
-        "visitante": "Agustín Medina",
-        "goles_l": 2,
-        "goles_v": null
-      },
-      {
-        "local": "Ver más",
-        "visitante": "Entradas partidos",
-        "goles_l": null,
-        "goles_v": null
-      },
-      {
-        "local": "Noticias fútbol argentino",
-        "visitante": "Estadísticas Copa Argentina",
-        "goles_l": null,
+        "local": "Nacho Fernández",
+        "visitante": "Pablo Ferreira",
+        "goles_l": 3,
         "goles_v": null
       },
       {
         "local": "Mié 02/12",
-        "visitante": "Boca Juniors",
+        "visitante": "Final",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Platense",
-        "visitante": "El juego compulsivo es perjudicial para vos y tu família +18",
-        "goles_l": null,
-        "goles_v": null
+        "local": "Boca Juniors",
+        "visitante": "Platense",
+        "goles_l": 3,
+        "goles_v": 0
       }
     ]
   }
