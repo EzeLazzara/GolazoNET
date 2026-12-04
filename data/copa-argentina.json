@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T20:51:37.203379",
+  "actualizado": "2026-12-04T10:31:01.202348",
   "bracket": {
     "32avos": [
       {
@@ -409,6 +409,18 @@
         "goles_v": null
       },
       {
+        "local": "Ver más",
+        "visitante": "Copa Argentina merchandise",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Fútbol argentino noticias",
+        "visitante": "Estadísticas fútbol",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
         "local": "Asistencias",
         "visitante": "Manuel Lanzini",
         "goles_l": null,
@@ -446,19 +458,19 @@
       },
       {
         "local": "Tarjetas Rojas",
-        "visitante": "Thiago Cardozo",
+        "visitante": "Pablo Ferreira",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Augusto Max",
-        "visitante": "Carlos Izquierdoz",
+        "local": "Thiago Cardozo",
+        "visitante": "Augusto Max",
         "goles_l": 1,
         "goles_v": null
       },
       {
-        "local": "Fernando Alarcón",
-        "visitante": "Franco Fagundez",
+        "local": "Carlos Izquierdoz",
+        "visitante": "Fernando Alarcón",
         "goles_l": 1,
         "goles_v": null
       },
@@ -478,18 +490,6 @@
         "local": "Nacho Fernández",
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
-        "goles_v": null
-      },
-      {
-        "local": "Ver más",
-        "visitante": "Copa Argentina merchandise",
-        "goles_l": null,
-        "goles_v": null
-      },
-      {
-        "local": "Fútbol argentino noticias",
-        "visitante": "Estadísticas fútbol",
-        "goles_l": null,
         "goles_v": null
       },
       {
