@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T20:22:10.491697",
+  "actualizado": "2026-12-05T02:45:54.850569",
   "bracket": {
     "32avos": [
       {
@@ -409,6 +409,18 @@
         "goles_v": null
       },
       {
+        "local": "Ver más",
+        "visitante": "Camisetas Belgrano",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Camisetas Estudiantes",
+        "visitante": "Prensa deportiva",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
         "local": "Asistencias",
         "visitante": "Manuel Lanzini",
         "goles_l": null,
@@ -479,6 +491,210 @@
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
         "goles_v": null
+      },
+      {
+        "local": "PARTIDOS ACTUALES",
+        "visitante": "Dom 12/07",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Independiente Rivadavia",
+        "visitante": "Tigre",
+        "goles_l": 1,
+        "goles_v": 0
+      },
+      {
+        "local": "Jue 16/07",
+        "visitante": "Final",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Racing Club",
+        "visitante": "Defensa y Justicia",
+        "goles_l": 4,
+        "goles_v": 1
+      },
+      {
+        "local": "Sarmiento",
+        "visitante": "Boca Juniors",
+        "goles_l": 0,
+        "goles_v": 2
+      },
+      {
+        "local": "Vie 17/07",
+        "visitante": "Por penales",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "San Lorenzo",
+        "visitante": "Riestra",
+        "goles_l": 1,
+        "goles_v": 1
+      },
+      {
+        "local": "River Plate",
+        "visitante": "Aldosivi",
+        "goles_l": 1,
+        "goles_v": 3
+      },
+      {
+        "local": "Mié 12/08",
+        "visitante": "Final",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Atletico Tucuman",
+        "visitante": "Independiente",
+        "goles_l": 4,
+        "goles_v": 0
+      },
+      {
+        "local": "Mar 18/08",
+        "visitante": "Por penales",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Riestra",
+        "visitante": "Gimnasia y Esgrima La Plata",
+        "goles_l": 1,
+        "goles_v": 1
+      },
+      {
+        "local": "Por penales",
+        "visitante": "Banfield",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Midland",
+        "visitante": "Mié 19/08",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Racing Club",
+        "visitante": "Belgrano",
+        "goles_l": 1,
+        "goles_v": 0
+      },
+      {
+        "local": "Mié 26/08",
+        "visitante": "Final",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Aldosivi",
+        "visitante": "Independiente Rivadavia",
+        "goles_l": 0,
+        "goles_v": 2
+      },
+      {
+        "local": "Jue 27/08",
+        "visitante": "Final",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Estudiantes",
+        "visitante": "Barracas Central",
+        "goles_l": 3,
+        "goles_v": 1
+      },
+      {
+        "local": "Por penales",
+        "visitante": "Platense",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Instituto",
+        "visitante": "Mié 02/09",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Por penales",
+        "visitante": "Velez Sarsfield",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Boca Juniors",
+        "visitante": "Mié 09/09",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Por penales",
+        "visitante": "Riestra",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Banfield",
+        "visitante": "Mié 16/09",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Por penales",
+        "visitante": "Independiente Rivadavia",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Atletico Tucuman",
+        "visitante": "Dom 27/09",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Racing Club",
+        "visitante": "Boca Juniors",
+        "goles_l": 2,
+        "goles_v": 3
+      },
+      {
+        "local": "Jue 01/10",
+        "visitante": "Final",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Platense",
+        "visitante": "Estudiantes",
+        "goles_l": 1,
+        "goles_v": 0
+      },
+      {
+        "local": "Mié 28/10",
+        "visitante": "Por penales",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Atletico Tucuman",
+        "visitante": "Platense",
+        "goles_l": 1,
+        "goles_v": 1
+      },
+      {
+        "local": "Sáb 14/11",
+        "visitante": "Final",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Banfield",
+        "visitante": "Boca Juniors",
+        "goles_l": 0,
+        "goles_v": 3
       },
       {
         "local": "Mié 02/12",
