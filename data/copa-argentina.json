@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T19:55:50.591612",
+  "actualizado": "2026-12-06T02:02:13.495842",
   "bracket": {
     "32avos": [
       {
@@ -409,18 +409,6 @@
         "goles_v": null
       },
       {
-        "local": "Ver más",
-        "visitante": "Promiedos suscripción",
-        "goles_l": null,
-        "goles_v": null
-      },
-      {
-        "local": "Análisis Promiedos",
-        "visitante": "Fútbol argentino",
-        "goles_l": null,
-        "goles_v": null
-      },
-      {
         "local": "Asistencias",
         "visitante": "Manuel Lanzini",
         "goles_l": null,
@@ -490,6 +478,18 @@
         "local": "Nacho Fernández",
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Copa Argentina merchandise",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Fútbol en vivo",
+        "visitante": "Estadísticas de fútbol",
+        "goles_l": null,
         "goles_v": null
       },
       {
