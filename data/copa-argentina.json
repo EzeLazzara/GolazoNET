@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:21:29.287062",
+  "actualizado": "2026-12-08T06:59:02.982686",
   "bracket": {
     "32avos": [
       {
@@ -478,6 +478,18 @@
         "local": "Nacho Fernández",
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Copa Argentina merchandise",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Fútbol en vivo",
+        "visitante": "Noticias de fútbol",
+        "goles_l": null,
         "goles_v": null
       },
       {
