@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T23:10:24.197746",
+  "actualizado": "2026-12-09T05:18:02.450710",
   "bracket": {
     "32avos": [
       {
@@ -406,6 +406,18 @@
         "local": "Guido Carrillo",
         "visitante": "Nicolás Laméndola",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Camisetas Belgrano",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Camisetas Estudiantes",
+        "visitante": "Prensa deportiva",
+        "goles_l": null,
         "goles_v": null
       },
       {
