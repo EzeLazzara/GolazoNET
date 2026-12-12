@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T05:11:58.792848",
+  "actualizado": "2026-12-12T10:53:12.361241",
   "bracket": {
     "32avos": [
       {
@@ -406,6 +406,18 @@
         "local": "Guido Carrillo",
         "visitante": "Nicolás Laméndola",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Racing Club entradas",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Ligas de fútbol",
+        "visitante": "Balones de fútbol",
+        "goles_l": null,
         "goles_v": null
       },
       {
