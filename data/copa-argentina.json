@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T09:33:01.339779",
+  "actualizado": "2026-12-15T15:15:24.355692",
   "bracket": {
     "32avos": [
       {
@@ -406,6 +406,18 @@
         "local": "Guido Carrillo",
         "visitante": "Nicolás Laméndola",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Champions League noticias",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Ligas de fútbol",
+        "visitante": "Balones de fútbol",
+        "goles_l": null,
         "goles_v": null
       },
       {
