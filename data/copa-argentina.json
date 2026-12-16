@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T09:25:59.730428",
+  "actualizado": "2026-12-16T20:49:52.332684",
   "bracket": {
     "32avos": [
       {
@@ -410,13 +410,13 @@
       },
       {
         "local": "Ver más",
-        "visitante": "Ligas de fútbol",
+        "visitante": "Copa Argentina tickets",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Balones de fútbol",
-        "visitante": "River Plate entradas",
+        "local": "Resultados Copa Argentina",
+        "visitante": "Estadísticas Copa Argentina",
         "goles_l": null,
         "goles_v": null
       },
@@ -490,6 +490,18 @@
         "local": "Nacho Fernández",
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Promiedos fútbol argentino",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Liga Profesional Argentina",
+        "visitante": "Fútbol en vivo",
+        "goles_l": null,
         "goles_v": null
       },
       {
