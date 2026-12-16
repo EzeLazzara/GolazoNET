@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T15:15:24.355692",
+  "actualizado": "2026-12-16T05:37:21.744049",
   "bracket": {
     "32avos": [
       {
@@ -410,13 +410,13 @@
       },
       {
         "local": "Ver más",
-        "visitante": "Champions League noticias",
+        "visitante": "Ligas de fútbol",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Ligas de fútbol",
-        "visitante": "Balones de fútbol",
+        "local": "Balones de fútbol",
+        "visitante": "River Plate entradas",
         "goles_l": null,
         "goles_v": null
       },
