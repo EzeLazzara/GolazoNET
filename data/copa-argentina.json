@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T16:35:14.861252",
+  "actualizado": "2026-12-19T23:42:57.716223",
   "bracket": {
     "32avos": [
       {
@@ -409,6 +409,18 @@
         "goles_v": null
       },
       {
+        "local": "Ver más",
+        "visitante": "Copa Argentina tickets",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Estadísticas fútbol",
+        "visitante": "Boca Juniors merchandising",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
         "local": "Asistencias",
         "visitante": "Manuel Lanzini",
         "goles_l": null,
@@ -478,6 +490,18 @@
         "local": "Nacho Fernández",
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Fútbol en vivo",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Boca Juniors noticias",
+        "visitante": "Noticias de fútbol",
+        "goles_l": null,
         "goles_v": null
       },
       {
