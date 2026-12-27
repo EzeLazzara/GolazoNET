@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:23:33.475499",
+  "actualizado": "2026-12-27T00:20:02.749614",
   "partidos": [
     {
       "id": 100,
@@ -304,6 +304,366 @@
     {
       "id": 115,
       "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "San Martín (For)",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Atlanta",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 116,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "San Telmo",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Midland",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 117,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Gimnasia y Tiro",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Colón",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 118,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Chacarita",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Maipú",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 119,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Estudiantes",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Colegiales",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 120,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Estudiantes",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Defensores",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 121,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Cipolletti",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Atlético Rafaela",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 122,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Tristan Suárez",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "San Martín (T)",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 123,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Ciudad De Bolivar",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Los Andes",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 124,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Temperley",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Agropecuario",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 125,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Gimnasia (Jujuy)",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Alte. Brown",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 126,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Aldosivi",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "CA Mitre",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 127,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "All Boys",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Racing (Cba)",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 128,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Excursionistas",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Morón",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 129,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "San Martín",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Almagro",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 130,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Patronato",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Central Norte",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 131,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Arsenal",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Quilmes",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 132,
+      "fecha": 1,
+      "dia": "Sáb 13/02",
+      "fechaISO": "2026-02-13",
+      "esHoy": false,
+      "liga": "nacional",
+      "ligaNombre": "Primera Nacional",
+      "local": {
+        "nombre": "Ferro",
+        "goles": null
+      },
+      "visitante": {
+        "nombre": "Chaco For Ever",
+        "goles": null
+      },
+      "hora": "08:00",
+      "minuto": null,
+      "estado": "programado"
+    },
+    {
+      "id": 133,
+      "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
       "esHoy": false,
@@ -322,7 +682,7 @@
       "estado": "programado"
     },
     {
-      "id": 116,
+      "id": 134,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -342,7 +702,7 @@
       "estado": "programado"
     },
     {
-      "id": 117,
+      "id": 135,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -362,7 +722,7 @@
       "estado": "programado"
     },
     {
-      "id": 118,
+      "id": 136,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -382,7 +742,7 @@
       "estado": "programado"
     },
     {
-      "id": 119,
+      "id": 137,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -402,7 +762,7 @@
       "estado": "programado"
     },
     {
-      "id": 120,
+      "id": 138,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -422,7 +782,7 @@
       "estado": "programado"
     },
     {
-      "id": 121,
+      "id": 139,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -442,7 +802,7 @@
       "estado": "programado"
     },
     {
-      "id": 122,
+      "id": 140,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -462,7 +822,7 @@
       "estado": "programado"
     },
     {
-      "id": 123,
+      "id": 141,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -482,7 +842,7 @@
       "estado": "programado"
     },
     {
-      "id": 124,
+      "id": 142,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
@@ -502,7 +862,7 @@
       "estado": "programado"
     },
     {
-      "id": 125,
+      "id": 143,
       "fecha": 1,
       "dia": "Sáb 06/02",
       "fechaISO": "2026-02-06",
