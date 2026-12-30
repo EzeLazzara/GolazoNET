@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T01:46:17.923446",
+  "actualizado": "2026-12-30T23:22:21.175133",
   "bracket": {
     "32avos": [
       {
@@ -288,6 +288,18 @@
         "local": "Nacho Fernández",
         "visitante": "Pablo Ferreira",
         "goles_l": 3,
+        "goles_v": null
+      },
+      {
+        "local": "Ver más",
+        "visitante": "Copa Argentina merchandise",
+        "goles_l": null,
+        "goles_v": null
+      },
+      {
+        "local": "Resultados Copa Argentina",
+        "visitante": "Estadísticas Copa Argentina",
+        "goles_l": null,
         "goles_v": null
       },
       {
