@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T19:33:35.885924",
+  "actualizado": "2027-01-01T01:47:44.797040",
   "bracket": {
     "32avos": [
       {
@@ -220,13 +220,13 @@
       },
       {
         "local": "Ver más",
-        "visitante": "Premier League estadísticas",
+        "visitante": "Calendario fútbol argentino",
         "goles_l": null,
         "goles_v": null
       },
       {
-        "local": "Calendario fútbol argentino",
-        "visitante": "Primeira Liga resultados",
+        "local": "Primeira Liga resultados",
+        "visitante": "Balones de fútbol",
         "goles_l": null,
         "goles_v": null
       },
